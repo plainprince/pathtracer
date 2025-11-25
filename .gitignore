@@ -1,0 +1,40 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled executables
+pathtracer
+pathtracer_graphics
+pathtracer_realtime
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Compiled shaders
+shaders_compiled/*.spv
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Output files
+*.ppm
+*.png
+renders/*.ppm
+renders/*.png
+

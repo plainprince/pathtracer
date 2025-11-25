@@ -1,0 +1,18 @@
+{
+  "name": "pathtracer-glb-converter",
+  "version": "1.0.0",
+  "description": "GLB to Pathtracer Scene Converter",
+  "main": "glb-to-scene.js",
+  "type": "module",
+  "scripts": {
+    "convert": "node glb-to-scene.js"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.0.8",
+    "@gltf-transform/extensions": "^4.0.8",
+    "@gltf-transform/functions": "^4.0.8"
+  },
+  "keywords": ["gltf", "glb", "pathtracer", "converter"],
+  "author": "",
+  "license": "MIT"
+} 
